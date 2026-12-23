@@ -15,7 +15,7 @@
   <description>Demo project for Spring Boot</description>
 
   <properties>
-    <bytebuddy.version>1.10.22</bytebuddy.version>
+    <bytebuddy.version>1.11.22</bytebuddy.version>
     <java.version>17</java.version>
   </properties>
 
